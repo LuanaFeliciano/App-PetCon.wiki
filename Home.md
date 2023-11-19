@@ -17,8 +17,3 @@ https://drive.google.com/file/d/17CG4yjGUJu-cDdKOwnPlwopCqoThiyeY/view?usp=shari
 ## Link 
 https://petcon.netlify.app/
 
-## Equipe
-- [Luana Gomes Feliciano]
-- [John Anderson Armeni]
-- [Kevin Nevile de Oliveira]
-- [Daniel Pontolio Clemente]
