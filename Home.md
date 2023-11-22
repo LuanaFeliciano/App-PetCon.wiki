@@ -29,6 +29,6 @@ Bem-vindo à wiki do aplicativo PetCon! Nosso projeto tem como objetivo aprimora
 ## APK
 https://drive.google.com/file/d/17CG4yjGUJu-cDdKOwnPlwopCqoThiyeY/view?usp=sharing
 
-## Link 
+## Link WEB
 https://petcon.netlify.app/
 
